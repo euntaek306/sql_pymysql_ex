@@ -4,7 +4,7 @@
 폴더 : sql_ex
 
 # pymysql 실습 환경 셋팅
-# 가상환경 샛팅
+# 가상환경 셋팅
 ```
 conda create -n llm_env python=3.10 # 새로운 가상환경 만들기
 conda activate llm_env # 가상환경 활성화
@@ -13,4 +13,10 @@ conda activate llm_env # 가상환경 활성화
 pip install ipykernel
 - jupyter lab에 가상환경(llm_env) 등록하기
 python -m ipykernel install --user --name llm_env
+```
+
+## 라이브러리 설치
+```
+-파이썬과 mysql 연동하기 위한 라이브러리
+pip install pymysql
 ```
